@@ -25,10 +25,10 @@ jobs:
     permissions:
       contents: read
     name: publish to crates.io
-    # This will publish to crates.io if secrets.CRATES_TOKEN is set in the workspace, otherwise do a dry-run
+    # Publish using the organization token, or perform a dry run if it is unavailable.
     runs-on: ubuntu-latest
     env:
-      CRATES_TOKEN: ${{ secrets.CRATES_IO_TOKEN }}
+      CRATES_TOKEN: ${{ secrets.CRATES_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
