@@ -11,7 +11,7 @@
 
 [package]
 name = "tracing-dlt"
-version = "0.2.0"
+version = "0.2.2"
 edition.workspace = true
 publish = true
 description = "DLT log sink for the tracing ecosystem"
