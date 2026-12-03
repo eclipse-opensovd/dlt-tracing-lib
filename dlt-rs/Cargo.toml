@@ -11,7 +11,7 @@
 
 [package]
 name = "dlt-rs"
-version = "0.2.0"
+version = "0.2.2"
 edition.workspace = true
 publish = true
 description = "Safe and idiomatic Rust wrapper for the C library libdlt to provide DLT logging capabilities for Rust applications"
